@@ -1,0 +1,8 @@
+{
+  "registered": "2026-11-25T08:39:30.012Z",
+  "kind": "Exploratory, specified after inspection of main CAMEL responses",
+  "motivation": "A boxed intermediate equation caused early termination on math-algebra-test-38.",
+  "scope": "Every one of the same 48 tasks in both replicates. Same roles, task, messages, maximum three paired turns, base model and evaluator. Reuse byte-identical calls; continue when the box is not a scalar rational, irrespective of correctness. Preserve main outcomes; no tuning based on sensitivity outcomes.",
+  "shared_prefix_records": 202,
+  "extra_budget_usd": 0.15
+}

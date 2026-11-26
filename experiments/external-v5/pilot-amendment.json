@@ -1,0 +1,7 @@
+{
+  "when": "After pilot, before main SwarmAgentic requests",
+  "symptom": "Author implementation repeats a structured reflection until the number of adjustments equals the number of flaws. On an empty list the model repeatedly returned one empty adjustment.",
+  "change": "An empty list maps to an empty reflection. For nonempty lists the original function receives an explicit structured length requirement. Stop after 20 model calls for an update. Old requests, including one interrupted attempt, retained for accounting. Search population, task split, test and fitness unchanged.",
+  "empty_velocity": "Upstream can emit a nonempty velocity for zero flaws and then index into an empty reflection. When no flaws are reported, the velocity is empty. Position update and code generation still run.",
+  "structured": "Validate returned tool arguments against the supplied JSON Schema and retry at most twice on malformed structure. Apply to all search prompts. Preserve first pilot and run fresh end-to-end pilot."
+}

@@ -1,0 +1,43 @@
+{
+  "split": {
+    "historical_questions": 456,
+    "new_questions": 80,
+    "intersection": 0,
+    "source_rebuild": true,
+    "source_sha256": "d9d5eb2bffc2634897bfd5036e62e1061a53f243abe35c830271451c53edca1b"
+  },
+  "fedot_snapshot": {
+    "compared": 104,
+    "differences": [],
+    "difference_count": 0
+  },
+  "replay": {
+    "fedot": {
+      "rows": 416,
+      "selection_and_candidates": 2,
+      "mismatches": 0,
+      "exit": 0
+    },
+    "camel": {
+      "rows": 96,
+      "selection_and_candidates": 0,
+      "mismatches": 0,
+      "exit": 0
+    },
+    "swarm": {
+      "rows": 352,
+      "selection_and_candidates": 10,
+      "mismatches": 0,
+      "exit": 0
+    },
+    "single": {
+      "rows": 96,
+      "selection_and_candidates": 0,
+      "mismatches": 0,
+      "exit": 0
+    }
+  },
+  "all_main_checks": "passed",
+  "provider_statement": "Costs from individual provider responses. Two interruptions without a known charge across pilot and main.",
+  "checked_at": "2026-11-25T08:49:08.755Z"
+}

@@ -1,0 +1,17 @@
+{
+  "checked": "2026-11-25T13:01:56.684Z",
+  "replicated": {
+    "compared": 98,
+    "differences": []
+  },
+  "baseline_rev": "d85bff7832cfbce79393ad7e203143ab8babac89",
+  "upstream_swarm_compose_cli_unchanged_in_v5": true,
+  "economics": {
+    "application_saving_percent": 10.21090059624603,
+    "per_deployment_break_even": 660,
+    "original_main": 0.24060820000000002,
+    "v5_main": 0.5532559800000001,
+    "incremental_cost": 0.24111570000000002
+  },
+  "runner_sha256": "07833699538a6b8162226ce29b777a88e789f5a8b935ac9f7338e867aaf2da6d"
+}

@@ -1,0 +1,109 @@
+{
+  "accounting": {
+    "main": {
+      "completed": 3185,
+      "known_usd": 1.50046878,
+      "unknown_attempts": 1
+    },
+    "pilot": {
+      "completed": 146,
+      "known_usd": 0.01710906,
+      "unknown_attempts": 1
+    },
+    "sensitivity_extra": {
+      "completed": 42,
+      "known_usd": 0.0109518,
+      "unknown_attempts": 0
+    }
+  },
+  "known_usd": 1.5285296400000001,
+  "unknown_attempts": 2,
+  "all_unique_paid_responses": 3373,
+  "main_wall_seconds": 1233.282941,
+  "sensitivity": {
+    "correct_by_repeat": [
+      33,
+      33
+    ],
+    "parsed": 86,
+    "fedot_minus_scalar_camel": 0.125,
+    "ci95": [
+      0.052083333333333336,
+      0.19791666666666666
+    ],
+    "changed": [
+      {
+        "rep": 0,
+        "id": "math-algebra-test-38",
+        "old": 0,
+        "new": 1
+      },
+      {
+        "rep": 0,
+        "id": "math-intermediate_algebra-test-185",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 0,
+        "id": "math-intermediate_algebra-test-516",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 0,
+        "id": "math-intermediate_algebra-test-535",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 0,
+        "id": "math-intermediate_algebra-test-634",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 0,
+        "id": "math-intermediate_algebra-test-803",
+        "old": 0,
+        "new": 1
+      },
+      {
+        "rep": 1,
+        "id": "math-algebra-test-38",
+        "old": 0,
+        "new": 1
+      },
+      {
+        "rep": 1,
+        "id": "math-algebra-test-54",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 1,
+        "id": "math-intermediate_algebra-test-185",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 1,
+        "id": "math-intermediate_algebra-test-516",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 1,
+        "id": "math-intermediate_algebra-test-535",
+        "old": 0,
+        "new": 0
+      },
+      {
+        "rep": 1,
+        "id": "math-intermediate_algebra-test-634",
+        "old": 0,
+        "new": 0
+      }
+    ]
+  }
+}

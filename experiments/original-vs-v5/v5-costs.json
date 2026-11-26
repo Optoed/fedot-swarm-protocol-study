@@ -1,0 +1,42 @@
+{
+  "selection": {
+    "attempts": 640,
+    "completed": 640,
+    "unknown_cost": 0,
+    "usd": 0.33754988,
+    "tokens": {
+      "prompt_tokens": 978050,
+      "completion_tokens": 610383
+    },
+    "providers": {
+      "Azure": 640
+    },
+    "finish_reasons": {
+      "stop": 640
+    },
+    "request_seconds": 2676.683000000008,
+    "span_seconds": 348.388401
+  },
+  "execution": {
+    "attempts": 336,
+    "completed": 336,
+    "unknown_cost": 0,
+    "usd": 0.2157061,
+    "tokens": {
+      "prompt_tokens": 450349,
+      "completion_tokens": 426678
+    },
+    "providers": {
+      "Azure": 336
+    },
+    "finish_reasons": {
+      "stop": 336
+    },
+    "request_seconds": 1740.0709999999863,
+    "span_seconds": 265.538906
+  },
+  "correct": [
+    38,
+    40
+  ]
+}

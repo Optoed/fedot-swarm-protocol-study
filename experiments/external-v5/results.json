@@ -1,0 +1,576 @@
+{
+  "methods": {
+    "fedot": {
+      "correct": 78.0,
+      "evaluations": 96,
+      "unique_tasks": 48,
+      "accuracy": 0.8125,
+      "by_repeat": [
+        38.0,
+        40.0
+      ],
+      "by_domain": {
+        "algebra": 45.0,
+        "intermediate_algebra": 33.0
+      },
+      "status": {
+        "parsed": 89,
+        "unparsed": 7
+      },
+      "selection": [
+        "triple_review",
+        "dual_review_v3"
+      ],
+      "search": {
+        "attempts": 640,
+        "completed": 640,
+        "unknown_cost": 0,
+        "usd": 0.33754988,
+        "tokens": {
+          "prompt_tokens": 978050,
+          "completion_tokens": 610383
+        },
+        "providers": {
+          "Azure": 640
+        },
+        "finish_reasons": {
+          "stop": 640
+        },
+        "request_seconds": 2676.683000000008,
+        "span_seconds": 348.388401
+      },
+      "test": {
+        "attempts": 336,
+        "completed": 336,
+        "unknown_cost": 0,
+        "usd": 0.2157061,
+        "tokens": {
+          "prompt_tokens": 450349,
+          "completion_tokens": 426678
+        },
+        "providers": {
+          "Azure": 336
+        },
+        "finish_reasons": {
+          "stop": 336
+        },
+        "request_seconds": 1740.0709999999863,
+        "span_seconds": 265.538906
+      },
+      "usd_per_test": 0.002246938541666667,
+      "median_test_wall_seconds": 50.828500000000076,
+      "per_repeat_billing": [
+        {
+          "search": {
+            "attempts": 320,
+            "completed": 320,
+            "unknown_cost": 0,
+            "usd": 0.1712144,
+            "tokens": {
+              "prompt_tokens": 505816,
+              "completion_tokens": 307630
+            },
+            "providers": {
+              "Azure": 320
+            },
+            "finish_reasons": {
+              "stop": 320
+            },
+            "request_seconds": 1343.6230000000032,
+            "span_seconds": 138.25699
+          },
+          "test": {
+            "attempts": 192,
+            "completed": 192,
+            "unknown_cost": 0,
+            "usd": 0.1294727,
+            "tokens": {
+              "prompt_tokens": 269143,
+              "completion_tokens": 256396
+            },
+            "providers": {
+              "Azure": 192
+            },
+            "finish_reasons": {
+              "stop": 192
+            },
+            "request_seconds": 1034.520999999998,
+            "span_seconds": 74.253012
+          }
+        },
+        {
+          "search": {
+            "attempts": 320,
+            "completed": 320,
+            "unknown_cost": 0,
+            "usd": 0.16633548,
+            "tokens": {
+              "prompt_tokens": 472234,
+              "completion_tokens": 302753
+            },
+            "providers": {
+              "Azure": 320
+            },
+            "finish_reasons": {
+              "stop": 320
+            },
+            "request_seconds": 1333.060000000005,
+            "span_seconds": 135.844181
+          },
+          "test": {
+            "attempts": 144,
+            "completed": 144,
+            "unknown_cost": 0,
+            "usd": 0.0862334,
+            "tokens": {
+              "prompt_tokens": 181206,
+              "completion_tokens": 170282
+            },
+            "providers": {
+              "Azure": 144
+            },
+            "finish_reasons": {
+              "stop": 144
+            },
+            "request_seconds": 705.5499999999884,
+            "span_seconds": 55.412871
+          }
+        }
+      ]
+    },
+    "camel": {
+      "correct": 63,
+      "evaluations": 96,
+      "unique_tasks": 48,
+      "accuracy": 0.65625,
+      "by_repeat": [
+        31,
+        32
+      ],
+      "by_domain": {
+        "algebra": 40,
+        "intermediate_algebra": 23
+      },
+      "status": {
+        "parsed": 83,
+        "unparsed": 13
+      },
+      "selection": [],
+      "search": {
+        "attempts": 0,
+        "completed": 0,
+        "unknown_cost": 0,
+        "usd": 0.0,
+        "tokens": {},
+        "providers": {},
+        "finish_reasons": {},
+        "request_seconds": 0,
+        "span_seconds": 0
+      },
+      "test": {
+        "attempts": 202,
+        "completed": 202,
+        "unknown_cost": 0,
+        "usd": 0.0795185,
+        "tokens": {
+          "prompt_tokens": 94617,
+          "completion_tokens": 177046
+        },
+        "providers": {
+          "Azure": 202
+        },
+        "finish_reasons": {
+          "stop": 202
+        },
+        "request_seconds": 809.2410000000054,
+        "span_seconds": 95.253806
+      },
+      "usd_per_test": 0.0008283177083333334,
+      "median_test_wall_seconds": 7.2654999999999745,
+      "per_repeat_billing": [
+        {
+          "search": {
+            "attempts": 0,
+            "completed": 0,
+            "unknown_cost": 0,
+            "usd": 0.0,
+            "tokens": {},
+            "providers": {},
+            "finish_reasons": {},
+            "request_seconds": 0,
+            "span_seconds": 0
+          },
+          "test": {
+            "attempts": 102,
+            "completed": 102,
+            "unknown_cost": 0,
+            "usd": 0.0399635,
+            "tokens": {
+              "prompt_tokens": 54607,
+              "completion_tokens": 88161
+            },
+            "providers": {
+              "Azure": 102
+            },
+            "finish_reasons": {
+              "stop": 102
+            },
+            "request_seconds": 407.7380000000039,
+            "span_seconds": 49.590652
+          }
+        },
+        {
+          "search": {
+            "attempts": 0,
+            "completed": 0,
+            "unknown_cost": 0,
+            "usd": 0.0,
+            "tokens": {},
+            "providers": {},
+            "finish_reasons": {},
+            "request_seconds": 0,
+            "span_seconds": 0
+          },
+          "test": {
+            "attempts": 100,
+            "completed": 100,
+            "unknown_cost": 0,
+            "usd": 0.039555,
+            "tokens": {
+              "prompt_tokens": 40010,
+              "completion_tokens": 88885
+            },
+            "providers": {
+              "Azure": 100
+            },
+            "finish_reasons": {
+              "stop": 100
+            },
+            "request_seconds": 401.5030000000015,
+            "span_seconds": 45.647443
+          }
+        }
+      ]
+    },
+    "swarm": {
+      "correct": 63,
+      "evaluations": 96,
+      "unique_tasks": 48,
+      "accuracy": 0.65625,
+      "by_repeat": [
+        30,
+        33
+      ],
+      "by_domain": {
+        "algebra": 41,
+        "intermediate_algebra": 22
+      },
+      "status": {
+        "parsed": 87,
+        "unparsed": 9
+      },
+      "selection": [
+        {
+          "gen": 0,
+          "particle": 1,
+          "train": 28,
+          "roles": [
+            "Problem Parser",
+            "Equation Formulator",
+            "Solution Strategist",
+            "Solution Solver",
+            "Answer Formatter",
+            "Final Integrator"
+          ]
+        },
+        {
+          "gen": 1,
+          "particle": 0,
+          "train": 27,
+          "roles": [
+            "Problem Analyst",
+            "Equation Formulator",
+            "Solution Solver",
+            "Answer Validator",
+            "Final Presenter",
+            "Algebraic Verification Specialist"
+          ]
+        }
+      ],
+      "search": {
+        "attempts": 1336,
+        "completed": 1335,
+        "unknown_cost": 1,
+        "usd": 0.5558611,
+        "tokens": {
+          "prompt_tokens": 1444639,
+          "completion_tokens": 1029165
+        },
+        "providers": {
+          "Azure": 1335
+        },
+        "finish_reasons": {
+          "stop": 1280,
+          "tool_calls": 55
+        },
+        "request_seconds": 4975.826000000012,
+        "span_seconds": 752.562503
+      },
+      "test": {
+        "attempts": 576,
+        "completed": 576,
+        "unknown_cost": 0,
+        "usd": 0.2486066,
+        "tokens": {
+          "prompt_tokens": 600334,
+          "completion_tokens": 471433
+        },
+        "providers": {
+          "Azure": 576
+        },
+        "finish_reasons": {
+          "stop": 576
+        },
+        "request_seconds": 2170.1509999999907,
+        "span_seconds": 448.373836
+      },
+      "usd_per_test": 0.0025896520833333333,
+      "median_test_wall_seconds": 21.52350000000024,
+      "per_repeat_billing": [
+        {
+          "search": {
+            "attempts": 795,
+            "completed": 794,
+            "unknown_cost": 1,
+            "usd": 0.3257656,
+            "tokens": {
+              "prompt_tokens": 808348,
+              "completion_tokens": 612775
+            },
+            "providers": {
+              "Azure": 794
+            },
+            "finish_reasons": {
+              "stop": 768,
+              "tool_calls": 26
+            },
+            "request_seconds": 2995.7040000000125,
+            "span_seconds": 410.13214
+          },
+          "test": {
+            "attempts": 288,
+            "completed": 288,
+            "unknown_cost": 0,
+            "usd": 0.1158922,
+            "tokens": {
+              "prompt_tokens": 255310,
+              "completion_tokens": 225903
+            },
+            "providers": {
+              "Azure": 288
+            },
+            "finish_reasons": {
+              "stop": 288
+            },
+            "request_seconds": 1067.0479999999934,
+            "span_seconds": 97.273844
+          }
+        },
+        {
+          "search": {
+            "attempts": 541,
+            "completed": 541,
+            "unknown_cost": 0,
+            "usd": 0.2300955,
+            "tokens": {
+              "prompt_tokens": 636291,
+              "completion_tokens": 416390
+            },
+            "providers": {
+              "Azure": 541
+            },
+            "finish_reasons": {
+              "stop": 512,
+              "tool_calls": 29
+            },
+            "request_seconds": 1980.1219999999994,
+            "span_seconds": 245.119573
+          },
+          "test": {
+            "attempts": 288,
+            "completed": 288,
+            "unknown_cost": 0,
+            "usd": 0.1327144,
+            "tokens": {
+              "prompt_tokens": 345024,
+              "completion_tokens": 245530
+            },
+            "providers": {
+              "Azure": 288
+            },
+            "finish_reasons": {
+              "stop": 288
+            },
+            "request_seconds": 1103.1029999999973,
+            "span_seconds": 105.925466
+          }
+        }
+      ]
+    },
+    "single": {
+      "correct": 71.0,
+      "evaluations": 96,
+      "unique_tasks": 48,
+      "accuracy": 0.7395833333333334,
+      "by_repeat": [
+        34.0,
+        37.0
+      ],
+      "by_domain": {
+        "algebra": 43.0,
+        "intermediate_algebra": 28.0
+      },
+      "status": {
+        "parsed": 87,
+        "unparsed": 9
+      },
+      "selection": [],
+      "search": {
+        "attempts": 0,
+        "completed": 0,
+        "unknown_cost": 0,
+        "usd": 0.0,
+        "tokens": {},
+        "providers": {},
+        "finish_reasons": {},
+        "request_seconds": 0,
+        "span_seconds": 0
+      },
+      "test": {
+        "attempts": 96,
+        "completed": 96,
+        "unknown_cost": 0,
+        "usd": 0.0632266,
+        "tokens": {
+          "prompt_tokens": 9866,
+          "completion_tokens": 155600
+        },
+        "providers": {
+          "Azure": 96
+        },
+        "finish_reasons": {
+          "stop": 95,
+          "length": 1
+        },
+        "request_seconds": 580.434000000002,
+        "span_seconds": 51.894157
+      },
+      "usd_per_test": 0.0006586104166666666,
+      "median_test_wall_seconds": 8.74200000000019,
+      "per_repeat_billing": [
+        {
+          "search": {
+            "attempts": 0,
+            "completed": 0,
+            "unknown_cost": 0,
+            "usd": 0.0,
+            "tokens": {},
+            "providers": {},
+            "finish_reasons": {},
+            "request_seconds": 0,
+            "span_seconds": 0
+          },
+          "test": {
+            "attempts": 48,
+            "completed": 48,
+            "unknown_cost": 0,
+            "usd": 0.0318709,
+            "tokens": {
+              "prompt_tokens": 4933,
+              "completion_tokens": 78444
+            },
+            "providers": {
+              "Azure": 48
+            },
+            "finish_reasons": {
+              "stop": 48
+            },
+            "request_seconds": 294.2380000000003,
+            "span_seconds": 26.679752
+          }
+        },
+        {
+          "search": {
+            "attempts": 0,
+            "completed": 0,
+            "unknown_cost": 0,
+            "usd": 0.0,
+            "tokens": {},
+            "providers": {},
+            "finish_reasons": {},
+            "request_seconds": 0,
+            "span_seconds": 0
+          },
+          "test": {
+            "attempts": 48,
+            "completed": 48,
+            "unknown_cost": 0,
+            "usd": 0.0313557,
+            "tokens": {
+              "prompt_tokens": 4933,
+              "completion_tokens": 77156
+            },
+            "providers": {
+              "Azure": 48
+            },
+            "finish_reasons": {
+              "stop": 47,
+              "length": 1
+            },
+            "request_seconds": 286.19600000000173,
+            "span_seconds": 25.190404
+          }
+        }
+      ]
+    }
+  },
+  "paired_fedot_minus": {
+    "camel": {
+      "difference": 0.15625,
+      "ci95": [
+        0.07291666666666667,
+        0.23958333333333334
+      ],
+      "task_counts": {
+        "tie": 34,
+        "fedot_higher": 13,
+        "other_higher": 1
+      }
+    },
+    "swarm": {
+      "difference": 0.15625,
+      "ci95": [
+        0.08333333333333333,
+        0.22916666666666666
+      ],
+      "task_counts": {
+        "tie": 32,
+        "fedot_higher": 15,
+        "other_higher": 1
+      }
+    },
+    "single": {
+      "difference": 0.07291666666666667,
+      "ci95": [
+        0.020833333333333332,
+        0.13541666666666666
+      ],
+      "task_counts": {
+        "tie": 39,
+        "fedot_higher": 8,
+        "other_higher": 1
+      }
+    }
+  },
+  "distinct_provider_responses": 3185
+}

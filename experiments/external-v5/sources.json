@@ -1,0 +1,36 @@
+{
+  "swarmagentic": {
+    "commit": "d7346ed6c56cecdfb8244c7c4b5276a983010b91",
+    "files": {
+      "mgsm/eval.py": "495d1c85eaefbaf1ff3a9e5ba7a7f4f95e468c680e9067e70326cf36a15dd862",
+      "mgsm/func.py": "54c89209368a0c6378bdb98382a149f8f7731c43d258da133cb27da9e8fb5b6b",
+      "mgsm/logger.py": "96639b0d3c9430aaf72ea6abbe5297f9a462a17a71204c51eff1d692bf1ce8fa",
+      "mgsm/prompt/base.py": "cee3bd0ed3ddc93aa45db4cbe51f314f387592bf6d47302cb7894281e555446d",
+      "mgsm/prompt/best_global.py": "f2f13b652b48d591830d3903301621b0e5e6a19d1589d388e17005ecbfdd3a53",
+      "mgsm/prompt/best_personal.py": "e5bd81c384b190ebd78f104f0e717b83498448d67a8639d94507bf0c9fb62e60",
+      "mgsm/prompt/failure_identify.py": "f4724fb980d43aea50f15f906cb19be43c02b673eb3622ddfbad98d72b697680",
+      "mgsm/prompt/failure_improve.py": "b395e1d38799f49e5c4c10a6ba2de8d8c7330b6760274c3af984feb9d7a80daa",
+      "mgsm/prompt/feedback_give.py": "6d60ce301e4c0143979ac3650f38ff12501471daea83f5d1dd304302a75756a5",
+      "mgsm/prompt/feedback_summarize.py": "cfbbf0ffab57125f0d2eb7e2eb3eb2d877c4e55add4770b5912f64f46200170a",
+      "mgsm/prompt/team_init.py": "de6c88b80adc899a178d3bb7c4695968e4fce0f9889b9ac6de816af749de7a9d",
+      "mgsm/prompt/team_update.py": "8a8fc3ab832da3853ad0fe584ef03664742f7cb6d894c6543dbb03c399c783f3",
+      "mgsm/prompt/velocity_init.py": "ad1f7238c1b75b8cc7383e78e8ad6199769642a1f091570f41e6dedbc4f5c982",
+      "mgsm/prompt/velocity_update.py": "751259181644b15966355883a6a423db7a6c2f343eacb64b0d547d9ace631d98",
+      "mgsm/prompt/write_forward.py": "693b389a47727ce36f6315a540abafab7dfc2eaba8f1ad76aa56be50f497b403",
+      "mgsm/pso.py": "743c54891de2d6f45a404711532ed3a7af5ba4ddd840d5166de02b31020cf574",
+      "mgsm/role.py": "fb7e6b7f324bbff2f444262909f46983bba5bcf6977a84eefa2357c559ade5b9",
+      "mgsm/test.py": "fa8cf4c1c4e4bf8189e09f1fcadcc6f11cfe3cebe3134359e37d44155bd69ab1"
+    }
+  },
+  "camel": {
+    "version": "0.2.16",
+    "wheel_sha256": "35dd5558b1187e04ff3208f00ea255220fe80778f728370e736d6e3a37f23d05",
+    "pypi_sha256": "35dd5558b1187e04ff3208f00ea255220fe80778f728370e736d6e3a37f23d05"
+  },
+  "fedot": {
+    "commit": "528dcad4423ee28e75bc3049a482f2ad777e2e55"
+  },
+  "inputs": {
+    "plan_sha256": "d9d5eb2bffc2634897bfd5036e62e1061a53f243abe35c830271451c53edca1b"
+  }
+}

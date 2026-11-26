@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-25T12:55:26.740Z",
+  "baseline": "d85bff7832cfbce79393ad7e203143ab8babac89",
+  "v5_ref": "528dcad4423ee28e75bc3049a482f2ad777e2e55",
+  "plan_sha256": "d9d5eb2bffc2634897bfd5036e62e1061a53f243abe35c830271451c53edca1b",
+  "selection": "merge-base(main,V5); official benchmarks/swarm/run.py composed mode; no baseline outcome inspected",
+  "model": "openai/gpt-4.1-nano",
+  "temperature": 0.2,
+  "max_tokens": 8192,
+  "personas": 10,
+  "rounds": 3,
+  "min_active": 2,
+  "max_active": 4,
+  "ranked": false,
+  "live_cast": false,
+  "feed_width": 12,
+  "seeds": [
+    7,
+    8
+  ],
+  "compose": "Once per repeat for algebra, default one repair and original handwritten fallback.",
+  "output": "A single model call receives the question and all recorded posts and returns an exact boxed answer. Count that call in application cost. Keep default two-sentence conduct.",
+  "scorer": "unchanged answers_v2.grade",
+  "test": "Reuse same 48 heldout questions and stored V5 results; no baseline tuning on holdout. Post hoc extension to an already observed V5 comparison.",
+  "failure": "A completion truncated by length is kept as a failed role output, or scored zero if final response. Save provider failures and retries. Exact charges reported separately.",
+  "budget_usd": 1.8,
+  "pilot": "One separate synthetic question with default cast size and same controls."
+}

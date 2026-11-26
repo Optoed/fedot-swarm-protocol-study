@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-25",
+  "plan_sha256": "d9d5eb2bffc2634897bfd5036e62e1061a53f243abe35c830271451c53edca1b",
+  "fedot": "528dcad4423ee28e75bc3049a482f2ad777e2e55",
+  "swarmagentic": "d7346ed6c56cecdfb8244c7c4b5276a983010b91",
+  "camel": "camel-ai==0.2.16",
+  "model": "openai/gpt-4.1-nano",
+  "replicates": 2,
+  "search": [
+    24,
+    8
+  ],
+  "heldout": 48,
+  "screen": "six V5 workflows; original shared roots, margin one, independent confirmation, source tie break",
+  "swarm": "two particles (initial design temperatures 0.2/0.6), two evaluated generations on all 32 dev tasks; upstream init, code, team, personal/global best, velocity, position; exact scorer; development errors feed back to design only; restricted straight-line team.call programs up to 12 calls; invalid candidates score zero; if no feasible candidates record failure",
+  "camel_config": "official RolePlaying, mathematics teacher (user) and mathematician (assistant), no task specification, no tools, at most 3 full turns; stop on first assistant boxed answer or termination; submit last assistant response",
+  "single": "independent original single workflow",
+  "format": "boxed final rational; score by V5 answers_v2",
+  "external_task_prompt": "Solve the given algebra problem. Give your final exact rational answer in \\boxed{...}.",
+  "temperature": 0.2,
+  "max_tokens": 8192,
+  "scoring": "All 48 rows per repeat; failed or truncated model outputs score zero. Transport failures journaled; at most two retries. No outcome-based reruns. All money in USD from API. One small pilot per adapter outside the 80 questions.",
+  "cost_caps_usd": {
+    "fedot": 1.4,
+    "swarm": 2.5,
+    "camel": 0.8,
+    "single": 0.25
+  },
+  "primary": "paired accuracy by unique problem averaged over repeats; percentile bootstrap paired by problem within domain conditional on selected teams; costs separately by method/stage; report failures, calls and time."
+}

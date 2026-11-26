@@ -1,0 +1,94 @@
+{
+  "original": {
+    "correct": [
+      40,
+      38
+    ],
+    "by_domain": {
+      "algebra": 46,
+      "intermediate_algebra": 32
+    },
+    "parsed": 91
+  },
+  "v5": {
+    "correct": [
+      38,
+      40
+    ],
+    "by_domain": {
+      "algebra": 45,
+      "intermediate_algebra": 33
+    },
+    "parsed": 89
+  },
+  "v5_minus_original": {
+    "difference_pp": 0.0,
+    "ci95_pp": [
+      -7.291666666666667,
+      7.291666666666667
+    ],
+    "task_counts": {
+      "tied": 39,
+      "original_higher": 5,
+      "v5_higher": 4
+    }
+  },
+  "main_costs": {
+    "discussion": {
+      "completed": 864,
+      "unknown": 0,
+      "usd": 0.1779723,
+      "input_tokens": 567687,
+      "output_tokens": 303009
+    },
+    "synthesis": {
+      "completed": 96,
+      "unknown": 0,
+      "usd": 0.0622641,
+      "input_tokens": 292117,
+      "output_tokens": 82631
+    },
+    "compose": {
+      "completed": 2,
+      "unknown": 0,
+      "usd": 0.0003718,
+      "input_tokens": 1250,
+      "output_tokens": 617
+    }
+  },
+  "pilot_costs": {
+    "discussion": {
+      "completed": 10,
+      "unknown": 0,
+      "usd": 0.0002541,
+      "input_tokens": 1469,
+      "output_tokens": 268
+    },
+    "synthesis": {
+      "completed": 1,
+      "unknown": 0,
+      "usd": 6.97e-05,
+      "input_tokens": 349,
+      "output_tokens": 87
+    },
+    "compose": {
+      "completed": 1,
+      "unknown": 0,
+      "usd": 0.0001837,
+      "input_tokens": 625,
+      "output_tokens": 303
+    }
+  },
+  "cast": [
+    {
+      "attempts": 1,
+      "fell_back": false,
+      "rejected": []
+    },
+    {
+      "attempts": 1,
+      "fell_back": false,
+      "rejected": []
+    }
+  ]
+}
