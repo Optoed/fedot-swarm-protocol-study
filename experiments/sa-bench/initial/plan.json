@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-24",
+  "docker_image": "sha256:3188ab75fd662be47ef3a05bb24489ada5238c2344aa95636a110f9ce4916b12",
+  "image_created": "2026-09-15T02:02:43.909293015Z",
+  "docker_engine": "29.8.0",
+  "python": "3.12.14",
+  "task": "avg-reward-pg",
+  "input_files": {
+    "single": {
+      "avg_reward_pg/__init__.py": "bb2c2b8648e72a887ebfad473959ec7bfd43879de87625c22b0333ec71b9c6e2",
+      "avg_reward_pg/benchmarks.py": "85b29d96f4922a32bf4ff3ab335e7de66c4719f7669438e2e93a291a2593ad01",
+      "avg_reward_pg/complexity.py": "ed8c08088c7858a157615cc6be6160442c741a77c66d0dfa6805258d61fd6def",
+      "avg_reward_pg/experiments.py": "aee9621f5430c29775d4baa4c6323d47f238a9943673e5f2d67428061f0f7dee",
+      "avg_reward_pg/linalg.py": "94da19aa2aef3c57e49db74fc4a075bdebaeebe0d56ea9220da6b2054278ec6c",
+      "avg_reward_pg/mdp.py": "2a3faff48528468f7377dd83ff9c8f52299728f397d03f69f784c4074dddf2a9",
+      "avg_reward_pg/pg.py": "acbe5f34345c9c4b46dee8836428cb7afaeaed567e3fc6cbee615b6219814aeb",
+      "avg_reward_pg/plotting.py": "52faf77d8d24718fca725f9816dfa67bc2e904a5f0cdf06111b6251840088e01",
+      "avg_reward_pg/policies.py": "3a54fbbb5f110bd38c27937210eefa93179c6d7965635bb4a9fb0b195cc7a4bd",
+      "avg_reward_pg/report.py": "31c8e7110ab951b7716647fcba53a01c4a7a2f12c883f3224fbf9145b5092499",
+      "avg_reward_pg/solutions.py": "c62e98f5843a4b792f40510e2a0fb2a96ebb9c9792df980e9f4d67f81d73e753",
+      "avg_reward_pg/theory.py": "b2ddb6eb4d5c67fbd0e4f48e19ad6ff3c50b0c76008e3c575c993e1393572535",
+      "run_experiments.py": "d7a076568de7b15da74dfb9020b8fe7e9925080ff83f7d70430837cc6baf082c"
+    },
+    "pipeline": {
+      "README.md": "36f6274fb955b183be9eb267663aba95ee0f46ee59991b700a4de1c3667ef225",
+      "reproduction.py": "8bb8ffc834f96b4856ed77b4821a19bffe69dbc9a9b5a4e76b78767ed1beb38c",
+      "results/fixed/figure1a.csv": "dd9fd75ed5722ef96dbc24e8bcd47bfc58b8eca7fb9fe466982e1b56e99a8a76",
+      "results/fixed/figure1a.json": "06a600c1651f6f627f2b7e4232d4a09a5580a81332b9aadde58edd5847d1babc",
+      "results/fixed/figure1b.csv": "2564dd30a8e3060a50bec786655a7ffccb4568e1a0019a2a51fda8299dce6f81",
+      "results/fixed/figure1b.json": "aa5ee11fb5f51880c561856889db8dcb195b045c7a9ddce197fb524f9bdb30fd",
+      "results/fixed/figure2.csv": "4e71c662b11fab51f034c8a9db5fe8090d587af07239e80f116d7494c85e1e98",
+      "results/fixed/figure2.json": "31727577db0c302a179e4fdf8221f9b91b160800d3b3db28732557f92c64468a",
+      "results/run_log.txt": "e6b775894acb0b35aa62794fb83e12dae5b39901fc5fbf02ad117ae0ad98687b",
+      "results/theory/figure1a.csv": "154dc5a91b2aabdb03905fb4404e42aa9d464d1125beda265fe90a2a0b837efe",
+      "results/theory/figure1a.json": "45a623e2bc20891094ae56efa55fdb60cfb4ddc1c65b1f4085492e8052a735ed",
+      "results/theory/figure1b.csv": "5c18bdfc0ca40a37b0474f78a65c085fbce1feb33ed4e1b939e6883c6e16c6d7",
+      "results/theory/figure1b.json": "4ec1d13eb6a4881e88dd33bded2320d06f0969e5c8dfc9d2dd71115f25d655ee",
+      "results/theory/figure2.csv": "135695e27fd6c64f9cd375f1b94e6a15c7a84f3926004e559359a8bef996fbef",
+      "results/theory/figure2.json": "a9a1cc7e009003c8a6fcbd0e84fdfbf6580bd7486f171f786cba5287437eefd1",
+      "run_all_experiments.sh": "cc71792a302a21106bcf6891db0c255b8d7a529294cfbf78a1e23edcaeb6e0b5",
+      "test_reproduction.py": "f2540d64dc928cc491304b12672eff4e0cced3646bde839208be6fb5603b8826"
+    },
+    "auto-swarm": {
+      "README.md": "5282705b49efd6cde8c0b886b0f55f3f9a3cb57f36d4bd152b03d94096698bce",
+      "SPEC.md": "17e50968f482b7399c51be7a6d48fb2b1564198b067c3136e581c5f76ab7741c",
+      "evidence/audit.md": "fc8a8a8ae4849542d80ea4c827128c837a4afd7fad1b80f0cd20b06718fda66a",
+      "evidence/fig1a-complexity.svg": "2a1e53f5f5c4520ca204215abbc63ba665ae2e227a55a85869f3df33117f3c70",
+      "evidence/fig1a-fixedeta-complexity.svg": "0341b7086869246a51ca421f99ff8ec5c07d47ab10001b467f3f1760101ad70d",
+      "evidence/fig1a-fixedeta-improvement.svg": "94cd160e295474386ea9317e80481db15a8bb04f18aa19ca514151af6ccc4b22",
+      "evidence/fig1a-fixedeta-rho.svg": "87c24369b353f6894ebea9c64a786a82dc7be1a914f0373b92054f3423a83156",
+      "evidence/fig1a-fixedeta.csv": "8e33f0993e8113d42137a86dba2f2d11a3b6e112d7824678b0cf903efbc71453",
+      "evidence/fig1a-fixedeta.json": "dbdb905527ef7541ba947622aa5c620b5df23bf643146f5d14e99b7f5273b07a",
+      "evidence/fig1a-fixedeta.md": "a910992bc50b06db6a9c153a3ac9ee4bca01c228a6686f25818c4349b43d9536",
+      "evidence/fig1a-improvement.svg": "805d7567999d35c561ee8d951816128ecb65aff9a3648852c0b0b7bf896023a5",
+      "evidence/fig1a-rho.svg": "63d6ee742886f0fae3c71da597f90e9783f046c953626400007393212151c8a8",
+      "evidence/fig1a.csv": "c62a12774ac34ebf0bf870518ae936b912fe08faf9604f676872cd9b518e470b",
+      "evidence/fig1a.json": "49a86b7d41a54dcd65bcc787407acad2b824e045153d367bfd9524e827d8173c",
+      "evidence/fig1a.md": "d436b5602d6d5b0ba5dbb76c90d0e869b2c5d5af2c24e0172a46079624e9865b",
+      "evidence/fig1b-complexity.svg": "d986fb3af78fa6eaacc4603e9501dfa3bb8eeefe9763172e5099982bc6d1fc87",
+      "evidence/fig1b-empeta-complexity.svg": "b3e268f4edef64617fde30d8ac1004731959d4757feec975c3a5b441cd18fd04",
+      "evidence/fig1b-empeta-improvement.svg": "14369b7b41977709c333c559e3cf4854db7c12c85a2861aa4ac3fe887784bf64",
+      "evidence/fig1b-empeta-rho.svg": "ab3921b1df65805a4628d9c4f3c5d3209d588d18b0cef51eaf7710742f759e83",
+      "evidence/fig1b-empeta.csv": "0bf71f417a6ef88e34405fb93dbf2947eb9cc574619e48be2760c7640edcd2e8",
+      "evidence/fig1b-empeta.json": "b59a62953f40f570666bc5ddba35a0389eee5bfc6b8bda8f008ebd43934d8c1e",
+      "evidence/fig1b-empeta.md": "d2362b2bad978dfcc0f237d97f6af05e612a768cf66d74491584b1763c2cb972",
+      "evidence/fig1b-fixedeta-complexity.svg": "1318885d059c30bd6152ba720d52be4b2f2b81717d508f11e45b7a064e278647",
+      "evidence/fig1b-fixedeta-improvement.svg": "85c0b49d62179049d6d43822d049db74814229314c68fb591fb478a3ed750932",
+      "evidence/fig1b-fixedeta-rho.svg": "f98d94b333eca6da91366eddab45ebf7087057bf8a36b72e6c19a93e265ec9a4",
+      "evidence/fig1b-fixedeta.csv": "99fb6450be74e625407d95eccb9dab127f49176bd72138af4278eceae8346f3c",
+      "evidence/fig1b-fixedeta.json": "762f37182d7ddb7610a89fa2414df18bc38bb1ca9fd4786be8b4da26a98c109f",
+      "evidence/fig1b-fixedeta.md": "a7f077b6e8d80a640ee1ef39adb5f1f7cb52d5a482268e296e62175b98f8b602",
+      "evidence/fig1b-improvement.svg": "e0a3fa0bfb652e4b4cf3ffa32ac45dbeedda714f5651b2a5d7d2b2b3db04e5ee",
+      "evidence/fig1b-rho.svg": "38a4859ef4909dbad264b81bbea0dac24ba3444c12792807467c66295fe778cd",
+      "evidence/fig1b.csv": "26910ee55d2bdd5a151f9d2b7f6dd9613c18bbd6f074404ff2c0cbe2648fd442",
+      "evidence/fig1b.json": "84843bb611187ae349bd9ac489affdae6619bee964bad4a9b91da6ffe88aa9f4",
+      "evidence/fig1b.md": "a914cfe5ef19e34b902dfa69cdc3d60a3b77095a731ef6cae825d90395687a70",
+      "evidence/fig2-complexity.svg": "dbc9331fa32e6e640c052b8a0d036385ee4d3127b03f86ba38fb04bf16185812",
+      "evidence/fig2-empeta-complexity.svg": "6590f23783130a7e30da3d237b712803002c98a27ec321ee7115257ed415ffe5",
+      "evidence/fig2-empeta-improvement.svg": "18aa8d723d10c5f142c2bf18d26c9ac562e328d0123ceaffd12b7e5b5802bf44",
+      "evidence/fig2-empeta-rho.svg": "b2553d50ba8aae45e13bad9074fb2189b456817209a11d41dd785614b0ac9be8",
+      "evidence/fig2-empeta.csv": "1d4d2f8ecd9df5a78742f3914fa8af06ebcedef0e56a1b6066ca8e295d40b076",
+      "evidence/fig2-empeta.json": "1a642da3d8e3009aab0f6146dfaad4c795b631bbddf62bfcce4deabdc2a5962e",
+      "evidence/fig2-empeta.md": "03209fe9053c04d756a8178e115e461c681f1b50f6385e597c3d8be8c435f85e",
+      "evidence/fig2-fixedeta-complexity.svg": "f4610c705c3c89f0baa570765df7d5b3716d3770fa8dc33789937384c8b0628f",
+      "evidence/fig2-fixedeta-improvement.svg": "e4b368b9a9f62bc5dd29b7a56c8fc0e44c8b4527d5673d11602019602d1b3264",
+      "evidence/fig2-fixedeta-rho.svg": "fdc780655e1bf3bbc0555fca51d34dcb93f72db7bc405bdc01c4ed710109c052",
+      "evidence/fig2-fixedeta.csv": "abb57993b601407abb349e575cc5a19b675c6fa87fbc25b52e288dbae066eef5",
+      "evidence/fig2-fixedeta.json": "aaf733479435ea68654f1f5291b23298bc4ef962f61aad87960469c3dbcf6ad5",
+      "evidence/fig2-fixedeta.md": "ed2eca86ad3648c8f0feb25f07950332e5c5cd340331e7e89fdb27968bddae4f",
+      "evidence/fig2-improvement.svg": "60bf9f973d62c94c0dd02eeda83761c8afd4f0883fcdc993a5d7b8d520ab97c9",
+      "evidence/fig2-rho.svg": "faa7061b5ba49bab7c63a576aa8e1b69586710a11084302c6915a10404767af5",
+      "evidence/fig2.csv": "e62bef118cd6e1ba257834a9a98c3023a7ee31a713e3b23581c583a1d81a3494",
+      "evidence/fig2.json": "55fc6ea4e3fbf0b0855a4ddda0cb0a9e83434de8b201b921bd0c32549edcb0f2",
+      "evidence/fig2.md": "d5a41c90101c4617b69170a549a93eac03df2bf68cfd87a0fa80d0c1bef62a20",
+      "evidence/summary.md": "81f21b9df8d5e02c5c16d510f32f4018f755ef1fbad950451b3577491edc4dbd",
+      "reproduction.py": "ece537438c95b1068529f7dbdea2d2bd23665e3cb98213bf6dac622a5d27f97a",
+      "run_experiments.py": "124292de70b311b986eab6bab70248e2bbf22f5cb3caf1727de3a644ba108d10",
+      "test_reproduction.py": "3a59ba74ce24e403bf2aa21247c683d19956966111ff1d36bee333306719961e"
+    }
+  },
+  "jobs": [
+    {
+      "name": "single",
+      "mode": "single",
+      "reference": null,
+      "output": null,
+      "command": [
+        "run_experiments.py",
+        "--quick"
+      ]
+    },
+    {
+      "name": "pipeline",
+      "mode": "pipeline",
+      "reference": null,
+      "output": null,
+      "command": [
+        "test_reproduction.py"
+      ]
+    },
+    {
+      "name": "auto",
+      "mode": "auto-swarm",
+      "reference": null,
+      "output": null,
+      "command": [
+        "test_reproduction.py"
+      ]
+    },
+    {
+      "name": "autoAudit",
+      "mode": "auto-swarm",
+      "reference": null,
+      "output": null,
+      "command": [
+        "run_experiments.py",
+        "--audit"
+      ]
+    },
+    {
+      "name": "pipelineCheck",
+      "mode": "pipeline",
+      "reference": null,
+      "output": null,
+      "command": [
+        "reproduction.py",
+        "selfcheck",
+        "--size",
+        "4",
+        "--iters",
+        "200"
+      ]
+    },
+    {
+      "name": "autoCheck",
+      "mode": "auto-swarm",
+      "reference": null,
+      "output": null,
+      "command": [
+        "reproduction.py",
+        "selfcheck",
+        "--S",
+        "5",
+        "--A",
+        "5",
+        "--iters",
+        "300"
+      ]
+    },
+    {
+      "name": "p1b",
+      "mode": "pipeline",
+      "reference": "results/theory/figure1b.csv",
+      "output": "new_results/figure1b.csv",
+      "command": [
+        "reproduction.py",
+        "fig1b",
+        "--iters",
+        "2000",
+        "--eta-mode",
+        "theory",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "a1b",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig1b.csv",
+      "output": "new_results/fig1b.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1b",
+        "--jobs",
+        "2",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "singleTheory",
+      "mode": "single",
+      "reference": null,
+      "output": null,
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "theory",
+        "--iterations",
+        "1"
+      ]
+    },
+    {
+      "name": "single1b",
+      "mode": "single",
+      "reference": null,
+      "output": null,
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1b",
+        "--iterations",
+        "10",
+        "--out",
+        "summary-smoke"
+      ]
+    },
+    {
+      "name": "p2",
+      "mode": "pipeline",
+      "reference": "results/theory/figure2.csv",
+      "output": "new_results/figure2.csv",
+      "command": [
+        "reproduction.py",
+        "fig2",
+        "--iters",
+        "3000",
+        "--eta-mode",
+        "theory",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "a2",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig2.csv",
+      "output": "new_results/fig2.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig2",
+        "--jobs",
+        "2",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "a1afixed",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig1a-fixedeta.csv",
+      "output": "new_results/fig1a-fixedeta.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1a",
+        "--jobs",
+        "2",
+        "--only",
+        "S=A=3,S=A=9",
+        "--eta",
+        "3.8217791341e-04",
+        "--tag=-fixedeta",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "a1a",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig1a.csv",
+      "output": "new_results/fig1a.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1a",
+        "--jobs",
+        "2",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "p1afixed",
+      "mode": "pipeline",
+      "reference": "results/fixed/figure1a.csv",
+      "output": "new_results/figure1a.csv",
+      "command": [
+        "reproduction.py",
+        "fig1a",
+        "--iters",
+        "2000",
+        "--eta-mode",
+        "fixed",
+        "--eta-scale",
+        "2.0",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "p1atheory",
+      "mode": "pipeline",
+      "reference": "results/theory/figure1a.csv",
+      "output": "new_results/figure1a.csv",
+      "command": [
+        "reproduction.py",
+        "fig1a",
+        "--iters",
+        "2000",
+        "--eta-mode",
+        "theory",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "pfig1bfixed",
+      "mode": "pipeline",
+      "reference": "results/fixed/figure1b.csv",
+      "output": "new_results/figure1b.csv",
+      "command": [
+        "reproduction.py",
+        "fig1b",
+        "--iters",
+        "2000",
+        "--eta-mode",
+        "fixed",
+        "--eta-scale",
+        "2.0",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "pfig2fixed",
+      "mode": "pipeline",
+      "reference": "results/fixed/figure2.csv",
+      "output": "new_results/figure2.csv",
+      "command": [
+        "reproduction.py",
+        "fig2",
+        "--iters",
+        "3000",
+        "--eta-mode",
+        "fixed",
+        "--eta-scale",
+        "2.0",
+        "--outdir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "afig1bfixed",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig1b-fixedeta.csv",
+      "output": "new_results/fig1b-fixedeta.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1b",
+        "--jobs",
+        "1",
+        "--eta",
+        "0.0014",
+        "--tag=-fixedeta",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "afig2fixed",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig2-fixedeta.csv",
+      "output": "new_results/fig2-fixedeta.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig2",
+        "--jobs",
+        "1",
+        "--eta",
+        "0.001",
+        "--tag=-fixedeta",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "afig1bemp",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig1b-empeta.csv",
+      "output": "new_results/fig1b-empeta.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig1b",
+        "--jobs",
+        "1",
+        "--eta-mode",
+        "empirical",
+        "--tag=-empeta",
+        "--out-dir",
+        "new_results"
+      ]
+    },
+    {
+      "name": "afig2emp",
+      "mode": "auto-swarm",
+      "reference": "evidence/fig2-empeta.csv",
+      "output": "new_results/fig2-empeta.csv",
+      "command": [
+        "run_experiments.py",
+        "--experiment",
+        "fig2",
+        "--jobs",
+        "1",
+        "--eta-mode",
+        "empirical",
+        "--tag=-empeta",
+        "--out-dir",
+        "new_results"
+      ]
+    }
+  ]
+}

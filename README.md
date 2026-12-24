@@ -1,5 +1,7 @@
 # Выбор протокола взаимодействия агентов в FEDOT.Swarm
 
+[SA-Bench. Проверка оценок и расходов, запуск кода в Docker](experiments/sa-bench/initial/README.md)
+
 Пётр Стеклянников, Университет ИТМО, группа J4132. НИР первого семестра, 2026/27. Тема индивидуального задания — *Experimental Study of Methods for Automatic Construction and Optimization of Multi-Agent Systems*.
 
 Я исследовал, сколько стоит выбрать схему взаимодействия агентов и как выбранная схема решает новые задачи. Реализацию V5 построил на [FEDOT.Swarm](https://github.com/ITMO-NSS-team/FEDOT.Swarm). Здесь опубликованы код экспериментов, записи ответов, препринт командной статьи и презентация для защиты.
