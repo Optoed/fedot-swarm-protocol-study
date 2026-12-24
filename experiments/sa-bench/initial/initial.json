@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "task": "avg-reward-pg",
+  "scope": "initial-only",
+  "judge": "openai/gpt-5.6-luna",
+  "records": {
+    "single": {
+      "source": "scenario-a-20260915/avg-reward-pg/single",
+      "file_sha256": [
+        "01a87fa938a0e07de3c945550424375c967e3ce5dd5b93cde158cc3f5889c913",
+        "45cd23e5b80877ca761b0578920f61414c2dc1b235b20c84bc90f83572c69519"
+      ],
+      "network_error": true,
+      "task_id_mismatch": true,
+      "workers": [
+        [
+          "sole reproducer",
+          223676,
+          0.23269337000000004
+        ]
+      ],
+      "claims": {
+        "D1": [
+          [
+            "avg-reward-pg-D1-001",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-002",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-003",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-004",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-005",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D1-006",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D1-007",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D1-008",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D1-009",
+            0.75
+          ]
+        ],
+        "D2": [
+          [
+            "avg-reward-pg-D2-001",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D2-002",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D2-003",
+            0
+          ],
+          [
+            "avg-reward-pg-D2-004",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-005",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D2-006",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D2-007",
+            0.75
+          ]
+        ],
+        "D3": [
+          [
+            "avg-reward-pg-D3-001",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D3-002",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D3-003",
+            0.25
+          ]
+        ],
+        "D4": [
+          [
+            "avg-reward-pg-D4-001",
+            0
+          ],
+          [
+            "avg-reward-pg-D4-002",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D4-003",
+            0.5
+          ]
+        ]
+      },
+      "reported_sas": 0.4891
+    },
+    "pipeline": {
+      "source": "scenario-a-20260915/avg-reward-pg/pipeline",
+      "file_sha256": [
+        "f87e311fe200797d3105c8b23cc8d28c735d869979881da82b6df15a94833a16",
+        "d87a8a021c2599bb934df666d5c26ce768f1429cfe108d6c6c27ee0d82620eb6"
+      ],
+      "network_error": true,
+      "task_id_mismatch": false,
+      "workers": [
+        [
+          "paper analyst",
+          295458,
+          0.573270122
+        ],
+        [
+          "implementation engineer",
+          88317,
+          0.023247540000000004
+        ],
+        [
+          "verification engineer",
+          177446,
+          0.141564488
+        ]
+      ],
+      "claims": {
+        "D1": [
+          [
+            "avg-reward-pg-D1-001",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-002",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D1-003",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-004",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-005",
+            0
+          ],
+          [
+            "avg-reward-pg-D1-006",
+            0
+          ],
+          [
+            "avg-reward-pg-D1-007",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D1-008",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D1-009",
+            0.25
+          ]
+        ],
+        "D2": [
+          [
+            "avg-reward-pg-D2-001",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D2-002",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D2-003",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D2-004",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-005",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-006",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D2-007",
+            0.5
+          ]
+        ],
+        "D3": [
+          [
+            "avg-reward-pg-D3-001",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D3-002",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D3-003",
+            0.75
+          ]
+        ],
+        "D4": [
+          [
+            "avg-reward-pg-D4-001",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D4-002",
+            0.25
+          ],
+          [
+            "avg-reward-pg-D4-003",
+            0.5
+          ]
+        ]
+      },
+      "reported_sas": 0.4861
+    },
+    "auto-swarm": {
+      "source": "scenario-a-feedback-pilot-20260916/avg-reward-pg/auto-swarm",
+      "file_sha256": [
+        "c07f53c656518d4efef5a11e12ae223e76ca93d432e72fbf5116680d5598b649",
+        "414f85128f2de148f86138d09c1185229f6f88a9f7d35a63428bc47f7ba25217"
+      ],
+      "network_error": false,
+      "task_id_mismatch": false,
+      "workers": [
+        [
+          "swarm architect",
+          257732,
+          0.36264637600000005
+        ],
+        [
+          "swarm-architect",
+          322625,
+          0.49654954399999995
+        ],
+        [
+          "average-reward-theory-engineer",
+          165647,
+          0.14537289
+        ],
+        [
+          "simulation-reproduction-engineer",
+          236397,
+          0.37926326600000015
+        ],
+        [
+          "validation-engineer",
+          282867,
+          0.29006042800000004
+        ],
+        [
+          "integration repair lead",
+          401638,
+          0.4753434820000001
+        ]
+      ],
+      "claims": {
+        "D1": [
+          [
+            "avg-reward-pg-D1-001",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-002",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-003",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-004",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-005",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-006",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D1-007",
+            1
+          ],
+          [
+            "avg-reward-pg-D1-008",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D1-009",
+            1
+          ]
+        ],
+        "D2": [
+          [
+            "avg-reward-pg-D2-001",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-002",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-003",
+            1
+          ],
+          [
+            "avg-reward-pg-D2-004",
+            0.5
+          ],
+          [
+            "avg-reward-pg-D2-005",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-006",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D2-007",
+            0.5
+          ]
+        ],
+        "D3": [
+          [
+            "avg-reward-pg-D3-001",
+            1
+          ],
+          [
+            "avg-reward-pg-D3-002",
+            1
+          ],
+          [
+            "avg-reward-pg-D3-003",
+            0.75
+          ]
+        ],
+        "D4": [
+          [
+            "avg-reward-pg-D4-001",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D4-002",
+            0.75
+          ],
+          [
+            "avg-reward-pg-D4-003",
+            0.75
+          ]
+        ]
+      },
+      "reported_sas": 0.8314
+    }
+  }
+}
